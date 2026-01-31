@@ -1,0 +1,31 @@
+#EXTINF:0, RADIOS SCO
+
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/reaarvmfwejy.jpg",Classic Metal Radio
+http://quincy.torontocast.com:2100/stream
+
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/679/classic-rock-station.3a3fd1f7.png",Classic Rock Vibes (AAC)
+https://streaming.shoutcast.com/classic-rock-vibes-aac
+
+#EXTINF:-1 tvg-logo="https://cdn.iconscout.com/icon/free/png-256/free-the-icon-svg-download-png-282707.png",Beatles Radio
+https://strw3.openstream.co/981
+
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/894/soft-rock-radio.e5f0a15a.jpg",Wonder 80's (AAC)
+https://80.streeemer.com/listen/80s/radio.aac
+
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/679/classic-rock-station.3a3fd1f7.png",Soft Rock Radio (MP3)
+https://gold.streamguys1.com/softrock.mp3
+
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/984/beam-fm.edf8798f.png",Beam FM (AAC)
+https://beamfm.streeemer.com/listen/beam_fm/radio.aac
+
+#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/2/26822.v8.png",Classic Rock Florida
+https://das-edge11-live365-dal03.cdnstream.com/a06375
+
+#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/0/6860.v1.png",Oldies 107.9
+https://usa13.fastcast4u.com/proxy/srncommu?mp=/1
+
+#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/6/26836.v6.png",Magic Oldies Florida
+https://das-edge12-live365-dal02.cdnstream.com/a46209
+
+#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/6/108306.v5.png",LITT Live
+https://das-sa39.cdnstream1.com/5570_128
